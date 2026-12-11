@@ -8,12 +8,13 @@ Zoznam komunitných integrácií, aplikácií/doplnkov a kariet nástenky releva
 - ⚡ [Energie a trhy s elektrinou](#-energie-a-trhy-s-elektrinou)
 - 📦 [Sledovanie zásielok](#-sledovanie-zásielok)
 - 🚌 [Verejná doprava](#-verejná-doprava)
+- 📆 [Kalendáre](#-kalendáre)
 - 🗑️ [Zber odpadu](#️-zber-odpadu)
 - 🚰 [Voda](#-voda)
 - 📺 [TV program a kiná](#-tv-program-a-kiná)
 - 🎙️ [Hlasoví asistenti](#️-hlasoví-asistenti)
 - 🎓 [Vzdelávanie](#-vzdelávanie)
-- 📋 [Karty a nástenky](#-karty-a-nástenky)
+- ❤️ [Zdravie](#-zdravie)
 
 ---
 
@@ -71,6 +72,10 @@ Zoznam komunitných integrácií, aplikácií/doplnkov a kariet nástenky releva
 * **Popis:** Neoficiálna integrácia pre zákaznícku zónu ZSE (Západoslovenská energetika, Slovensko) — fakturácia, platby, HDO tarifa, elektrina a plyn. Poskytuje senzory pre najbližšiu platbu a sumu, zálohu, spôsob platby, tarifu, posledné vyúčtovanie, najbližšie ročné vyúčtovanie, zostatok a mesačnú spotrebu. Obsahuje aj štatistiky platieb a vrátení peňazí do dlhodobých štatistík HA, pripravený dashboard (`dashboards/zse_dashboard.yaml`), HDO binárny senzor s presnými časmi prepínania a podporu plynu. Vyžaduje účet s e-mailom a heslom (bez Google/Facebook, MFA alebo captcha).
 * **Repozitár:** https://github.com/KriszDK/ha-zse-energia
 
+### FVE Card (`tomasbobala/solax-fve-card`)
+* **Popis:** Animovaná karta energetického toku pre Home Assistant a SolaX (aj Huawei, Fronius, GoodWe, Deye, SolarEdge, Sunways) — FV stringy, invertor, batéria s ovládaním SOC, sieť a tarifa, spotrebiče a wallbox. Karta je dostupná v angličtine a slovenčine (automaticky podľa HA alebo vynútene), má vizuálny editor bez potreby YAML a objavuje entity integrácie `solax_modbus` automaticky. Obsahuje animované toky, predpoveď (Forecast.Solar / Solcast), denný profil, fázové zaťaženie, upozornenie na zastarané dáta a ďalšie. 
+* **Repozitár:** https://github.com/tomasbobala/solax-fve-card  
+
 ---
 
 ## 📦 Sledovanie zásielok
@@ -90,6 +95,18 @@ Zoznam komunitných integrácií, aplikácií/doplnkov a kariet nástenky releva
 ### `ha-bratislava-mhd`
 * **Popis:** Integrácia pre Home Assistant pre odchody bratislavskej MHD v reálnom čase (DPB / `imhd.sk`) doplnená o kartu nástenky.
 * **Repozitár:** https://github.com/dmitthedazed/ha-bratislava-mhd
+
+---
+
+## 📆 Kalendáre
+
+### CZ/SK School & Work Calendar pro Home Assistant (`HA---CZ-SK-Kalendar`)
+* **Popis:** Dynamický kalendár a senzory školských a pracovných dní pre Slovensko a Česko.
+* **Repozitár:** https://github.com/joshuaaaaa/HA---CZ-SK-Kalendar
+
+### Kalendár menín (`ha-meniny-kalendar`)
+* **Popis:** Kalendár menín pre import do integrácie Miestny kalendár pre Home Assistant.
+* **Repozitár:** https://github.com/dodog/ha-meniny-kalendar
 
 ---
 
@@ -149,9 +166,8 @@ Zoznam komunitných integrácií, aplikácií/doplnkov a kariet nástenky releva
 
 ---
 
-## 📋 Karty a nástenky
+## ❤️ Zdravie
 
-### FVE Card (`tomasbobala/solax-fve-card`)
-* **Popis:** Animovaná karta energetického toku pre Home Assistant a SolaX (aj Huawei, Fronius, GoodWe, Deye, SolarEdge, Sunways) — FV stringy, invertor, batéria s ovládaním SOC, sieť a tarifa, spotrebiče a wallbox. Karta je dostupná v angličtine a slovenčine (automaticky podľa HA alebo vynútene), má vizuálny editor bez potreby YAML a objavuje entity integrácie `solax_modbus` automaticky. Obsahuje animované toky, predpoveď (Forecast.Solar / Solcast), denný profil, fázové zaťaženie, upozornenie na zastarané dáta a ďalšie. Vyžaduje Home Assistant 2023.9+.
-* **Referenčný súbor:** `dist/solax-fve-card.js`
-* **Repozitár:** https://github.com/tomasbobala/solax-fve-card
+### Librelink (`dodog/librelink`)
+* **Popis:** Integrácia pre Home Assistant, ktorá načítava údaje o hladine glukózy z aplikácie LibreLink (FreeStyle Libre) a sprístupňuje ich ako senzory pre zobrazenie na nástenke a v automatizáciách.
+* **Repozitár:** https://github.com/dodog/librelink
