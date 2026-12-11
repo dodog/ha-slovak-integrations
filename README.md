@@ -15,7 +15,6 @@ Zoznam komunitných integrácií, doplnkov a kariet nástenky relevantných pre 
 - 🎙️ [Hlasoví asistenti](#️-hlasoví-asistenti)
 - 🎓 [Vzdelávanie](#-vzdelávanie)
 - ❤️ [Zdravie](#-zdravie)
-
 ---
 
 ## 🌦️ Počasie a výstrahy
@@ -167,7 +166,10 @@ Zoznam komunitných integrácií, doplnkov a kariet nástenky relevantných pre 
 ---
 
 ## ❤️ Zdravie
+## ❤️ Zdravie
 
 ### Librelink (`dodog/librelink`)
 * **Popis:** Integrácia pre Home Assistant, ktorá načítava údaje o hladine glukózy z aplikácie LibreLink (FreeStyle Libre) a sprístupňuje ich ako senzory pre zobrazenie na nástenke a v automatizáciách.
 * **Repozitár:** https://github.com/dodog/librelink
+
+---
