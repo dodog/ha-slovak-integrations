@@ -87,6 +87,10 @@ Zoznam komunitných integrácií, doplnkov a kariet nástenky relevantných pre 
 *  Špecializovaná integrácia na sledovanie zásielok SPS. Podporuje viacero doručovacích PSČ (napr. domov a práca) a prispôsobuje frekvenciu dotazovania podľa stavu zásielky (napr. každých 15 minút v deň doručenia). Poskytuje súhrnné senzory ako „Incoming Parcels“ a „Next Delivery“.
 * 🔗 https://github.com/ha-parcel-integrations/ha-slovak-parcel-service
 
+### Packeta & Zásilkovna — Parcel Tracker (`ha-parcel-integrations/ha-packeta`)
+*  Vlastná integrácia pre Home Assistant, ktorá sleduje vaše zásielky od Packety (Zásilkovna) — stredoeurópskej siete výdajných miest a schránok (Slovensko, ČR, HU, PL, RO). Nie je potrebný žiadny účet: sledovacie číslo začínajúce na „Z“ zadáte sami, rovnako ako na stránke sledovania zásielok Packety.
+* 🔗 https://github.com/ha-parcel-integrations/ha-packeta
+
 ---
 
 ## 🚌 Verejná doprava
