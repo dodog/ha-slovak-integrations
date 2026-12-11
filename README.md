@@ -14,7 +14,7 @@ Zoznam komunitných integrácií, doplnkov a kariet nástenky relevantných pre 
 - 📺 [TV program a kiná](#-tv-program-a-kiná)
 - 🎙️ [Hlasoví asistenti](#️-hlasoví-asistenti)
 - 🎓 [Vzdelávanie](#-vzdelávanie)
-- ❤️ [Zdravie](#-zdravie)
+- ❤️ [Zdravie](#zdravie)
 ---
 
 ## 🌦️ Počasie a výstrahy
