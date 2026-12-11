@@ -4,8 +4,8 @@ Zoznam komunitných integrácií, doplnkov a kariet nástenky relevantných pre 
 
 ## Obsah
 
-- 🌦️ [Počasie a výstrahy](#️-počasie-a-výstrahy)
-- ⚡ [Energie a trhy s elektrinou](#-energie-a-trhy-s-elektrinou)
+- 🌦️ [Počasie](#️-počasie)
+- ⚡ [Energie](#-energie-a-trhy-s-elektrinou)
 - 📦 [Sledovanie zásielok](#-sledovanie-zásielok)
 - 🚌 [Verejná doprava](#-verejná-doprava)
 - 📆 [Kalendáre](#-kalendáre)
@@ -17,7 +17,7 @@ Zoznam komunitných integrácií, doplnkov a kariet nástenky relevantných pre 
 - ❤️ [Zdravie](#️-zdravie)
 ---
 
-## 🌦️ Počasie a výstrahy
+## 🌦️ Počasie
 
 ### SHMÚ Weather (`ha-shmu`)
 * **Popis:** Neoficiálna vlastná integrácia pre Home Assistant so slovenskými meteorologickými dátami od Slovenského hydrometeorologického ústavu (SHMÚ), vrátane aktuálnych pozorovaní, predpovedí/radarových dát a **CAP binárnych senzorov výstrah**. Stanicu a meracie miesto je možné vybrať.
