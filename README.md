@@ -1,4 +1,4 @@
-# Integrácie a karty pre Home Assistant pre Slovensko
+# Home Assistant integrácie a karty pre Slovensko
 
 Zoznam komunitných integrácií, doplnkov a kariet nástenky relevantných pre **Slovensko** do aplikácie Home Assistant.
 
